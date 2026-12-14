@@ -1,0 +1,56 @@
+{
+  "parametros_tobera": {
+    "longitud_m": 2.0,
+    "diametro_entrada_m": 0.2,
+    "diametro_garganta_m": 0.1,
+    "area_entrada_m2": 0.031415926535897934,
+    "area_garganta_m2": 0.007853981633974483,
+    "cociente_areas": 4.0
+  },
+  "agua": {
+    "rho_kg_m3": 998.0,
+    "caudal_m3_s": 0.015707963267948967,
+    "flujo_masico_kg_s": 15.67654734141307,
+    "v_entrada_m_s": 0.5,
+    "v_garganta_m_s": 2.0,
+    "cociente_velocidades_medido": 4.0,
+    "cociente_areas_real": 4.0,
+    "longitud_tapon_inicial_m": 0.16,
+    "longitud_tapon_garganta_m": 0.6399999999999999,
+    "factor_estiramiento_medido": 3.999999999999999,
+    "volumen_tapon_m3": 0.00502654824574367,
+    "error_rel_volumen_max": 1.716788387058139e-06
+  },
+  "gas_transitorio": {
+    "rho_base_kg_m3": 1.2,
+    "v_entrada_m_s": 0.6,
+    "v_garganta_m_s": 3.0,
+    "amplitud_pulso_kg_m3": 0.3,
+    "periodo_pulso_s": 1.2,
+    "amplitud_oleada_kg_m3": 0.6,
+    "t_oleada_s": 2.4,
+    "n_celdas": 200,
+    "dt_s": 0.001,
+    "cfl_max": 0.29999999999999993,
+    "rho_min_medida_kg_m3": 0.96,
+    "rho_max_medida_kg_m3": 1.814734421417663,
+    "masa_inicial_kg": 0.042887900751832284,
+    "masa_max_dentro_kg": 0.06071685673124309,
+    "masa_final_dentro_kg": 0.04843414313410126,
+    "error_rel_balance_masa_max": 2.023718117395089e-14
+  },
+  "gas_estacionario": {
+    "rho_entrada_kg_m3": 1.2,
+    "rho_garganta_kg_m3": 0.9600000000000283,
+    "flujo_masico_entrada_kg_s": 0.02261946710584651,
+    "flujo_masico_garganta_kg_s": 0.022619467105847176,
+    "error_rel_estacionario_garganta": 2.944958038392145e-14,
+    "error_rel_estacionario_max_dominio": 2.944958038392145e-14
+  },
+  "umbrales_verificacion": {
+    "error_rel_volumen_agua_max": 1e-05,
+    "error_rel_cociente_velocidad_max": 1e-06,
+    "error_rel_balance_masa_gas_max": 1e-11,
+    "error_rel_estacionario_gas_max": 1e-06
+  }
+}
